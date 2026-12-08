@@ -1,0 +1,11 @@
+id,building,unit,timestamp,text,incident
+R1,Shanti,402,2026-12-08 09:00,Water pressure is low,A
+R2,Shanti,302,2026-12-08 09:12,Paani nahi aa raha hai,A
+R3,Shanti,202,2026-12-08 09:22,Bathroom tap dry no water,A
+R4,Shanti,401,2026-12-08 09:15,Water pressure is low,B
+R5,Lotus,402,2026-12-08 09:10,Water pressure is low,C
+R6,Shanti,303,2026-12-08 10:00,Power outage lights off,D
+R7,Shanti,304,2026-12-08 10:08,Bijli nahi hai,D
+R8,Shanti,101,2026-12-08 10:15,Door lock broken,E
+R9,Shanti,402,2026-12-08 15:00,Water pressure low,F
+R10,Shanti,203,2026-12-08 10:20,Socket sparks and no power,G

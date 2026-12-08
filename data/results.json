@@ -1,0 +1,29 @@
+{
+  "reports": 156,
+  "positive_pairs": 108,
+  "category_accuracy": 0.654,
+  "results": [
+    {
+      "method": "Text similarity \u2265 0.35",
+      "precision": 0.4,
+      "recall": 0.241,
+      "f1": 0.301,
+      "pairs": 264
+    },
+    {
+      "method": "Category + time",
+      "precision": 0.406,
+      "recall": 0.583,
+      "f1": 0.479,
+      "pairs": 264
+    },
+    {
+      "method": "Topology + ML + time",
+      "precision": 0.718,
+      "recall": 0.565,
+      "f1": 0.632,
+      "pairs": 264
+    }
+  ],
+  "note": "Synthetic, separately authored phrases; repeated templates and assumed topology limit external validity. Ambiguous same-asset independent incidents included. Pair metrics restricted to 60-minute candidates; not cluster metrics."
+}

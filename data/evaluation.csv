@@ -1,0 +1,157 @@
+id,building,unit,timestamp,text,category_truth,incident
+E0,Shanti,102,2026-11-01T00:00:00,shower has barely any flow,water,0-0
+E1,Shanti,202,2026-11-01T00:09:00,shower has barely any flow,water,0-0
+E2,Shanti,302,2026-11-01T00:18:00,kitchen faucet is completely dry,water,0-0
+E3,Shanti,401,2026-11-01T00:05:00,pani band ho gaya,water,0-0-separate
+E4,Shanti,402,2026-11-01T00:12:00,pani band ho gaya,water,0-0-ambiguous
+E5,Shanti,301,2026-11-01T02:00:00,bijli chali gayi,electric,0-1
+E6,Shanti,302,2026-11-01T02:09:00,entire room went dark,electric,0-1
+E7,Shanti,303,2026-11-01T02:18:00,entire room went dark,electric,0-1
+E8,Shanti,501,2026-11-01T02:05:00,power keeps cutting out,electric,0-1-separate
+E9,Shanti,305,2026-11-01T02:12:00,entire room went dark,electric,0-1-ambiguous
+E10,Shanti,102,2026-11-01T04:00:00,bathroom wastewater pooling,drain,0-2
+E11,Shanti,202,2026-11-01T04:09:00,bathroom wastewater pooling,drain,0-2
+E12,Shanti,302,2026-11-01T04:18:00,nali blocked again,drain,0-2
+E13,Shanti,401,2026-11-01T04:05:00,nali blocked again,drain,0-2-separate
+E14,Shanti,402,2026-11-01T04:12:00,bathroom wastewater pooling,drain,0-2-ambiguous
+E15,Shanti,102,2026-11-02T00:00:00,pani band ho gaya,water,1-0
+E16,Shanti,202,2026-11-02T00:09:00,water has stopped upstairs,water,1-0
+E17,Shanti,302,2026-11-02T00:18:00,pani band ho gaya,water,1-0
+E18,Shanti,401,2026-11-02T00:05:00,water has stopped upstairs,water,1-0-separate
+E19,Shanti,301,2026-11-02T02:00:00,all wall outlets dead,electric,1-1
+E20,Shanti,302,2026-11-02T02:09:00,entire room went dark,electric,1-1
+E21,Shanti,303,2026-11-02T02:18:00,bijli chali gayi,electric,1-1
+E22,Shanti,501,2026-11-02T02:05:00,power keeps cutting out,electric,1-1-separate
+E23,Shanti,102,2026-11-02T04:00:00,dirty water coming back up,drain,1-2
+E24,Shanti,202,2026-11-02T04:09:00,dirty water coming back up,drain,1-2
+E25,Shanti,302,2026-11-02T04:18:00,nali blocked again,drain,1-2
+E26,Shanti,401,2026-11-02T04:05:00,nali blocked again,drain,1-2-separate
+E27,Shanti,102,2026-11-03T00:00:00,kitchen faucet is completely dry,water,2-0
+E28,Shanti,202,2026-11-03T00:09:00,shower has barely any flow,water,2-0
+E29,Shanti,302,2026-11-03T00:18:00,shower has barely any flow,water,2-0
+E30,Shanti,401,2026-11-03T00:05:00,water has stopped upstairs,water,2-0-separate
+E31,Shanti,301,2026-11-03T02:00:00,entire room went dark,electric,2-1
+E32,Shanti,302,2026-11-03T02:09:00,all wall outlets dead,electric,2-1
+E33,Shanti,303,2026-11-03T02:18:00,all wall outlets dead,electric,2-1
+E34,Shanti,501,2026-11-03T02:05:00,all wall outlets dead,electric,2-1-separate
+E35,Shanti,102,2026-11-03T04:00:00,bathroom wastewater pooling,drain,2-2
+E36,Shanti,202,2026-11-03T04:09:00,sink will not empty,drain,2-2
+E37,Shanti,302,2026-11-03T04:18:00,bathroom wastewater pooling,drain,2-2
+E38,Shanti,401,2026-11-03T04:05:00,sink will not empty,drain,2-2-separate
+E39,Shanti,102,2026-11-04T00:00:00,shower has barely any flow,water,3-0
+E40,Shanti,202,2026-11-04T00:09:00,kitchen faucet is completely dry,water,3-0
+E41,Shanti,302,2026-11-04T00:18:00,kitchen faucet is completely dry,water,3-0
+E42,Shanti,401,2026-11-04T00:05:00,pani band ho gaya,water,3-0-separate
+E43,Shanti,402,2026-11-04T00:12:00,shower has barely any flow,water,3-0-ambiguous
+E44,Shanti,301,2026-11-04T02:00:00,entire room went dark,electric,3-1
+E45,Shanti,302,2026-11-04T02:09:00,bijli chali gayi,electric,3-1
+E46,Shanti,303,2026-11-04T02:18:00,all wall outlets dead,electric,3-1
+E47,Shanti,501,2026-11-04T02:05:00,entire room went dark,electric,3-1-separate
+E48,Shanti,305,2026-11-04T02:12:00,bijli chali gayi,electric,3-1-ambiguous
+E49,Shanti,102,2026-11-04T04:00:00,bathroom wastewater pooling,drain,3-2
+E50,Shanti,202,2026-11-04T04:09:00,sink will not empty,drain,3-2
+E51,Shanti,302,2026-11-04T04:18:00,dirty water coming back up,drain,3-2
+E52,Shanti,401,2026-11-04T04:05:00,sink will not empty,drain,3-2-separate
+E53,Shanti,402,2026-11-04T04:12:00,dirty water coming back up,drain,3-2-ambiguous
+E54,Shanti,102,2026-11-05T00:00:00,pani band ho gaya,water,4-0
+E55,Shanti,202,2026-11-05T00:09:00,kitchen faucet is completely dry,water,4-0
+E56,Shanti,302,2026-11-05T00:18:00,kitchen faucet is completely dry,water,4-0
+E57,Shanti,401,2026-11-05T00:05:00,pani band ho gaya,water,4-0-separate
+E58,Shanti,301,2026-11-05T02:00:00,all wall outlets dead,electric,4-1
+E59,Shanti,302,2026-11-05T02:09:00,entire room went dark,electric,4-1
+E60,Shanti,303,2026-11-05T02:18:00,bijli chali gayi,electric,4-1
+E61,Shanti,501,2026-11-05T02:05:00,bijli chali gayi,electric,4-1-separate
+E62,Shanti,102,2026-11-05T04:00:00,nali blocked again,drain,4-2
+E63,Shanti,202,2026-11-05T04:09:00,sink will not empty,drain,4-2
+E64,Shanti,302,2026-11-05T04:18:00,sink will not empty,drain,4-2
+E65,Shanti,401,2026-11-05T04:05:00,dirty water coming back up,drain,4-2-separate
+E66,Shanti,102,2026-11-06T00:00:00,pani band ho gaya,water,5-0
+E67,Shanti,202,2026-11-06T00:09:00,kitchen faucet is completely dry,water,5-0
+E68,Shanti,302,2026-11-06T00:18:00,shower has barely any flow,water,5-0
+E69,Shanti,401,2026-11-06T00:05:00,pani band ho gaya,water,5-0-separate
+E70,Shanti,301,2026-11-06T02:00:00,entire room went dark,electric,5-1
+E71,Shanti,302,2026-11-06T02:09:00,all wall outlets dead,electric,5-1
+E72,Shanti,303,2026-11-06T02:18:00,power keeps cutting out,electric,5-1
+E73,Shanti,501,2026-11-06T02:05:00,all wall outlets dead,electric,5-1-separate
+E74,Shanti,102,2026-11-06T04:00:00,bathroom wastewater pooling,drain,5-2
+E75,Shanti,202,2026-11-06T04:09:00,nali blocked again,drain,5-2
+E76,Shanti,302,2026-11-06T04:18:00,dirty water coming back up,drain,5-2
+E77,Shanti,401,2026-11-06T04:05:00,nali blocked again,drain,5-2-separate
+E78,Shanti,102,2026-11-07T00:00:00,water has stopped upstairs,water,6-0
+E79,Shanti,202,2026-11-07T00:09:00,water has stopped upstairs,water,6-0
+E80,Shanti,302,2026-11-07T00:18:00,water has stopped upstairs,water,6-0
+E81,Shanti,401,2026-11-07T00:05:00,pani band ho gaya,water,6-0-separate
+E82,Shanti,402,2026-11-07T00:12:00,kitchen faucet is completely dry,water,6-0-ambiguous
+E83,Shanti,301,2026-11-07T02:00:00,bijli chali gayi,electric,6-1
+E84,Shanti,302,2026-11-07T02:09:00,bijli chali gayi,electric,6-1
+E85,Shanti,303,2026-11-07T02:18:00,all wall outlets dead,electric,6-1
+E86,Shanti,501,2026-11-07T02:05:00,power keeps cutting out,electric,6-1-separate
+E87,Shanti,305,2026-11-07T02:12:00,power keeps cutting out,electric,6-1-ambiguous
+E88,Shanti,102,2026-11-07T04:00:00,dirty water coming back up,drain,6-2
+E89,Shanti,202,2026-11-07T04:09:00,nali blocked again,drain,6-2
+E90,Shanti,302,2026-11-07T04:18:00,nali blocked again,drain,6-2
+E91,Shanti,401,2026-11-07T04:05:00,sink will not empty,drain,6-2-separate
+E92,Shanti,402,2026-11-07T04:12:00,bathroom wastewater pooling,drain,6-2-ambiguous
+E93,Shanti,102,2026-11-08T00:00:00,shower has barely any flow,water,7-0
+E94,Shanti,202,2026-11-08T00:09:00,shower has barely any flow,water,7-0
+E95,Shanti,302,2026-11-08T00:18:00,pani band ho gaya,water,7-0
+E96,Shanti,401,2026-11-08T00:05:00,pani band ho gaya,water,7-0-separate
+E97,Shanti,301,2026-11-08T02:00:00,power keeps cutting out,electric,7-1
+E98,Shanti,302,2026-11-08T02:09:00,entire room went dark,electric,7-1
+E99,Shanti,303,2026-11-08T02:18:00,power keeps cutting out,electric,7-1
+E100,Shanti,501,2026-11-08T02:05:00,power keeps cutting out,electric,7-1-separate
+E101,Shanti,102,2026-11-08T04:00:00,sink will not empty,drain,7-2
+E102,Shanti,202,2026-11-08T04:09:00,dirty water coming back up,drain,7-2
+E103,Shanti,302,2026-11-08T04:18:00,bathroom wastewater pooling,drain,7-2
+E104,Shanti,401,2026-11-08T04:05:00,bathroom wastewater pooling,drain,7-2-separate
+E105,Shanti,102,2026-11-09T00:00:00,kitchen faucet is completely dry,water,8-0
+E106,Shanti,202,2026-11-09T00:09:00,kitchen faucet is completely dry,water,8-0
+E107,Shanti,302,2026-11-09T00:18:00,shower has barely any flow,water,8-0
+E108,Shanti,401,2026-11-09T00:05:00,kitchen faucet is completely dry,water,8-0-separate
+E109,Shanti,301,2026-11-09T02:00:00,power keeps cutting out,electric,8-1
+E110,Shanti,302,2026-11-09T02:09:00,bijli chali gayi,electric,8-1
+E111,Shanti,303,2026-11-09T02:18:00,power keeps cutting out,electric,8-1
+E112,Shanti,501,2026-11-09T02:05:00,entire room went dark,electric,8-1-separate
+E113,Shanti,102,2026-11-09T04:00:00,dirty water coming back up,drain,8-2
+E114,Shanti,202,2026-11-09T04:09:00,nali blocked again,drain,8-2
+E115,Shanti,302,2026-11-09T04:18:00,bathroom wastewater pooling,drain,8-2
+E116,Shanti,401,2026-11-09T04:05:00,dirty water coming back up,drain,8-2-separate
+E117,Shanti,102,2026-11-10T00:00:00,pani band ho gaya,water,9-0
+E118,Shanti,202,2026-11-10T00:09:00,pani band ho gaya,water,9-0
+E119,Shanti,302,2026-11-10T00:18:00,kitchen faucet is completely dry,water,9-0
+E120,Shanti,401,2026-11-10T00:05:00,pani band ho gaya,water,9-0-separate
+E121,Shanti,402,2026-11-10T00:12:00,shower has barely any flow,water,9-0-ambiguous
+E122,Shanti,301,2026-11-10T02:00:00,all wall outlets dead,electric,9-1
+E123,Shanti,302,2026-11-10T02:09:00,power keeps cutting out,electric,9-1
+E124,Shanti,303,2026-11-10T02:18:00,entire room went dark,electric,9-1
+E125,Shanti,501,2026-11-10T02:05:00,entire room went dark,electric,9-1-separate
+E126,Shanti,305,2026-11-10T02:12:00,all wall outlets dead,electric,9-1-ambiguous
+E127,Shanti,102,2026-11-10T04:00:00,dirty water coming back up,drain,9-2
+E128,Shanti,202,2026-11-10T04:09:00,nali blocked again,drain,9-2
+E129,Shanti,302,2026-11-10T04:18:00,bathroom wastewater pooling,drain,9-2
+E130,Shanti,401,2026-11-10T04:05:00,nali blocked again,drain,9-2-separate
+E131,Shanti,402,2026-11-10T04:12:00,bathroom wastewater pooling,drain,9-2-ambiguous
+E132,Shanti,102,2026-11-11T00:00:00,shower has barely any flow,water,10-0
+E133,Shanti,202,2026-11-11T00:09:00,water has stopped upstairs,water,10-0
+E134,Shanti,302,2026-11-11T00:18:00,shower has barely any flow,water,10-0
+E135,Shanti,401,2026-11-11T00:05:00,pani band ho gaya,water,10-0-separate
+E136,Shanti,301,2026-11-11T02:00:00,bijli chali gayi,electric,10-1
+E137,Shanti,302,2026-11-11T02:09:00,power keeps cutting out,electric,10-1
+E138,Shanti,303,2026-11-11T02:18:00,bijli chali gayi,electric,10-1
+E139,Shanti,501,2026-11-11T02:05:00,all wall outlets dead,electric,10-1-separate
+E140,Shanti,102,2026-11-11T04:00:00,sink will not empty,drain,10-2
+E141,Shanti,202,2026-11-11T04:09:00,nali blocked again,drain,10-2
+E142,Shanti,302,2026-11-11T04:18:00,nali blocked again,drain,10-2
+E143,Shanti,401,2026-11-11T04:05:00,dirty water coming back up,drain,10-2-separate
+E144,Shanti,102,2026-11-12T00:00:00,water has stopped upstairs,water,11-0
+E145,Shanti,202,2026-11-12T00:09:00,kitchen faucet is completely dry,water,11-0
+E146,Shanti,302,2026-11-12T00:18:00,water has stopped upstairs,water,11-0
+E147,Shanti,401,2026-11-12T00:05:00,water has stopped upstairs,water,11-0-separate
+E148,Shanti,301,2026-11-12T02:00:00,entire room went dark,electric,11-1
+E149,Shanti,302,2026-11-12T02:09:00,bijli chali gayi,electric,11-1
+E150,Shanti,303,2026-11-12T02:18:00,bijli chali gayi,electric,11-1
+E151,Shanti,501,2026-11-12T02:05:00,entire room went dark,electric,11-1-separate
+E152,Shanti,102,2026-11-12T04:00:00,dirty water coming back up,drain,11-2
+E153,Shanti,202,2026-11-12T04:09:00,bathroom wastewater pooling,drain,11-2
+E154,Shanti,302,2026-11-12T04:18:00,nali blocked again,drain,11-2
+E155,Shanti,401,2026-11-12T04:05:00,nali blocked again,drain,11-2-separate
